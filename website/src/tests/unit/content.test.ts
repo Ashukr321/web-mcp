@@ -17,7 +17,7 @@ const read = (file: string) =>
 
 describe("notes in this repo", () => {
     it("gives every doc a title and a unique, URL-safe slug", () => {
-        expect(docs.length).toBe(21);
+        expect(docs.length).toBe(25);
         expect(new Set(docs.map((d) => d.slug)).size).toBe(docs.length);
         for (const doc of docs) {
             expect(doc.slug).toMatch(/^[a-z0-9-]+(\/[a-z0-9-]+)*$/);
@@ -151,7 +151,7 @@ describe("diagrams", () => {
                 ),
             ].map((m) => m[1]),
         );
-        expect(new Set(used).size).toBe(6);
+        expect(new Set(used).size).toBe(7);
         for (const name of used)
             for (const theme of ["light", "dark"])
                 expect(images).toContain(`diagrams/svg/${name}.${theme}.svg`);

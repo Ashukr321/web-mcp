@@ -1,6 +1,6 @@
 // Pages: network first, then cache, then the home page. Static files: cache first.
 // Bump the version when files under /content or /icons change without a new name.
-const CACHE = "web-mcp-v1";
+const CACHE = "web-mcp-v2";
 const STATIC = /^\/(_next\/static|icons|content)\//;
 
 self.addEventListener("install", (event) => {

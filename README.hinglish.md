@@ -13,12 +13,13 @@ MCP aur WebMCP ke aasaan notes: yeh kya hain, inki zaroorat kyun hai, yeh kaise 
 | [Trial aur Setup](03_Trial-and-Setup/README.md) | Trial on karein aur apna pehla tool jodein |
 | [Key Terms](04_Key-Terms/README.md) | Har zaroori shabd, aasaan bhasha mein |
 | [Interview Questions](05_Interview-Questions/README.md) | 30 sawaal, jawab ke saath |
+| [References](06_References/README.md) | Official documentation aur GitHub repositories |
 
 ## Mind map
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/svg/mind-map.dark.svg">
-  <img alt="Upar diye paanch sections ka mind map" src="diagrams/svg/mind-map.light.svg">
+  <img alt="Upar diye chhah sections ka mind map" src="diagrams/svg/mind-map.light.svg">
 </picture>
 
 ## Languages

@@ -16,4 +16,4 @@ npm run dev
 - **Checks:** `npm run lint`, `npm run typecheck`, `npm run test:unit`, `npm run build`.
 - **Vercel:** set Root Directory to `website`, keep "Include files outside the root directory" on, and set `NEXT_PUBLIC_APP_URL`.
 - **Docker:** run `docker compose up --build` in this folder.
-- **Diagrams:** edit `diagrams/src/*.txt` (`*.circle.txt` for circles), then run `ARCHIFY_DIR=<clone>/archify node diagrams/build.mjs` from the repo root. Rebuild after adding a category, so that the mind map includes it.
+- **Diagrams:** edit `diagrams/src/*.txt` (`*.circle.txt` for circles, `*.json` for architecture), then run `ARCHIFY_DIR=<clone>/archify node diagrams/build.mjs` from the repo root. Rebuild after adding a category, so that the mind map includes it.

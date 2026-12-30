@@ -1,0 +1,28 @@
+{
+  "title": "MCP architecture",
+  "layout": {"mode": "grid", "cols": 4, "cellW": 170, "cellH": 60, "gapX": 80, "gapY": 34},
+  "boundaries": [{"kind": "region", "label": "Host (AI app)", "wraps": ["model", "c0", "c1", "c2"]}],
+  "components": [
+    {"id": "model", "type": "cloud", "label": "Model", "sublabel": "in the AI app", "icon": "none", "row": 1, "col": 0, "size": [170, 60]},
+    {"id": "c0", "type": "frontend", "label": "Client 1", "sublabel": "one server only", "icon": "none", "row": 0, "col": 1, "size": [170, 60]},
+    {"id": "s0", "type": "backend", "label": "Filesystem server", "sublabel": "MCP server", "icon": "none", "row": 0, "col": 2, "size": [170, 60]},
+    {"id": "d0", "type": "database", "label": "Local files", "sublabel": "your computer", "icon": "none", "row": 0, "col": 3, "size": [170, 60]},
+    {"id": "c1", "type": "frontend", "label": "Client 2", "sublabel": "one server only", "icon": "none", "row": 1, "col": 1, "size": [170, 60]},
+    {"id": "s1", "type": "backend", "label": "GitHub server", "sublabel": "MCP server", "icon": "none", "row": 1, "col": 2, "size": [170, 60]},
+    {"id": "d1", "type": "database", "label": "GitHub API", "sublabel": "remote", "icon": "none", "row": 1, "col": 3, "size": [170, 60]},
+    {"id": "c2", "type": "frontend", "label": "Client 3", "sublabel": "one server only", "icon": "none", "row": 2, "col": 1, "size": [170, 60]},
+    {"id": "s2", "type": "backend", "label": "Database server", "sublabel": "MCP server", "icon": "none", "row": 2, "col": 2, "size": [170, 60]},
+    {"id": "d2", "type": "database", "label": "Database", "sublabel": "remote", "icon": "none", "row": 2, "col": 3, "size": [170, 60]}
+  ],
+  "connections": [
+    {"from": "model", "to": "c0", "fromSide": "right", "toSide": "left"},
+    {"from": "c0", "to": "s0", "fromSide": "right", "toSide": "left", "label": "stdio"},
+    {"from": "s0", "to": "d0", "fromSide": "right", "toSide": "left"},
+    {"from": "model", "to": "c1", "fromSide": "right", "toSide": "left"},
+    {"from": "c1", "to": "s1", "fromSide": "right", "toSide": "left", "label": "HTTP"},
+    {"from": "s1", "to": "d1", "fromSide": "right", "toSide": "left"},
+    {"from": "model", "to": "c2", "fromSide": "right", "toSide": "left"},
+    {"from": "c2", "to": "s2", "fromSide": "right", "toSide": "left", "label": "HTTP"},
+    {"from": "s2", "to": "d2", "fromSide": "right", "toSide": "left"}
+  ]
+}

@@ -13,12 +13,13 @@ MCP और WebMCP के आसान नोट्स: ये क्या ह�
 | [Trial और Setup](03_Trial-and-Setup/README.md) | Trial चालू करें और अपना पहला tool जोड़ें |
 | [ज़रूरी शब्द](04_Key-Terms/README.md) | हर अहम शब्द, आसान भाषा में |
 | [Interview के सवाल](05_Interview-Questions/README.md) | 30 सवाल, जवाब के साथ |
+| [References](06_References/README.md) | Official documentation और GitHub repositories |
 
 ## माइंड मैप
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="diagrams/svg/mind-map.dark.svg">
-  <img alt="ऊपर दिए पाँच sections का माइंड मैप" src="diagrams/svg/mind-map.light.svg">
+  <img alt="ऊपर दिए छह sections का माइंड मैप" src="diagrams/svg/mind-map.light.svg">
 </picture>
 
 ## भाषाएँ

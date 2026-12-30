@@ -30,7 +30,9 @@ Yeh notes version `2026-07-28` use karte hain. Kai purane tutorials mein ab bhi 
 
 | Topic | Aap kya seekhenge |
 |---|---|
+| [MCP Server Kya Hota Hai?](what-is-an-mcp-server.md) | Server kya karta hai, local aur remote |
 | [MCP Kaise Kaam Karta Hai](how-mcp-works.md) | Host, client, server, aur ek tool call ka poora raasta |
+| [MCP Architecture](mcp-architecture.md) | Host, clients, servers aur do layers |
 | [Tools, Resources aur Prompts](tools-resources-prompts.md) | Woh teen cheezein jo ek server de sakta hai |
 | [MCP Server Banayein](build-an-mcp-server.md) | JavaScript mein ek chhota, chalta hua server |
 

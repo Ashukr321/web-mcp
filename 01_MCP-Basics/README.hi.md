@@ -30,7 +30,9 @@ Standard न हो, तो हर AI app को हर system के लिए 
 
 | विषय | आप क्या सीखेंगे |
 |---|---|
+| [MCP Server क्या होता है?](what-is-an-mcp-server.md) | Server क्या करता है, local और remote |
 | [MCP कैसे काम करता है](how-mcp-works.md) | Host, client, server, और एक tool call का पूरा रास्ता |
+| [MCP Architecture](mcp-architecture.md) | Host, clients, servers और दो layers |
 | [Tools, Resources और Prompts](tools-resources-prompts.md) | वे तीन चीज़ें जो एक server दे सकता है |
 | [MCP Server बनाइए](build-an-mcp-server.md) | JavaScript में एक छोटा, चलता हुआ server |
 

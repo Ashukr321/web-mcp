@@ -4,6 +4,7 @@
 // Source format:  title: ...  |  main: id id id
 //                 id type Label | sublabel        (types: start active decision success failure)
 //                 from -> to : label
+// Architecture (name.json): Archify architecture fields plus a title, passed through as they are
 // Circle format (name.circle.txt):  title: ...  |  note: ...  |  step: Label (one per line, clockwise)
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
@@ -51,13 +52,18 @@ const sections = fs.readdirSync(root).filter((d) => /^\d+_/.test(d)).sort().map(
   return { slug: name.toLowerCase(), label: name.replaceAll("-", " "), topics };
 });
 
+const architecture = (name, { title, ...fields }) => ({
+  schema_version: 1,
+  diagram_type: "architecture",
+  meta: { title, locale: "en", output: `${name}.html`, quality_profile: "standard", legend: { mode: "hidden" } },
+  ...fields,
+});
+
 function mindMap() {
   const half = Math.ceil(sections.length / 2);
   const id = (s) => `s-${s.slug}`;
-  return {
-    schema_version: 1,
-    diagram_type: "architecture",
-    meta: { title: "MCP and WebMCP notes: all sections", locale: "en", output: "mind-map.html", quality_profile: "standard", legend: { mode: "hidden" } },
+  return architecture("mind-map", {
+    title: "MCP and WebMCP notes: all sections",
     layout: { mode: "grid", cols: 3, cellW: 210, cellH: 64, gapX: 90, gapY: 26 },
     components: [
       { id: "hub", type: "cloud", label: "MCP + WebMCP", sublabel: `${sections.length} sections`, icon: "none", row: Math.floor(half / 2), col: 1, size: [210, 64] },
@@ -68,7 +74,7 @@ function mindMap() {
       })),
     ],
     connections: sections.map((s, i) => ({ from: "hub", to: id(s), fromSide: i < half ? "left" : "right", toSide: i < half ? "right" : "left" })),
-  };
+  });
 }
 
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "diagrams-"));
@@ -77,6 +83,10 @@ const jobs = sources.filter((f) => !f.endsWith(".circle.txt")).map((f) => {
   const name = path.basename(f, ".txt");
   return [name, parseFlow(name, fs.readFileSync(path.join(here, "src", f), "utf8"))];
 });
+for (const f of fs.readdirSync(path.join(here, "src")).filter((f) => f.endsWith(".json"))) {
+  const name = path.basename(f, ".json");
+  jobs.push([name, architecture(name, JSON.parse(fs.readFileSync(path.join(here, "src", f), "utf8")))]);
+}
 jobs.push(["mind-map", mindMap()]);
 const circles = {};
 for (const f of sources.filter((f) => f.endsWith(".circle.txt"))) {

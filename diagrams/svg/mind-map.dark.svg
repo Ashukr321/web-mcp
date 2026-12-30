@@ -59,25 +59,29 @@ svg [data-node-id] &gt; .c-mask { fill-opacity: 1; }
           <path data-edge-from="hub" data-edge-to="s-trial-and-setup" data-edge-key="2" data-composition-points="340,216;295,216;295,292;250,292" data-composition-crossover="halo" data-composition-independent="true" d="M 340 216 L 307 216 Q 295 216 295 228 L 295 280 Q 295 292 283 292 L 250 292" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:3">
-          <path data-graph-role="automatic-crossover-underlay" d="M 550 195 L 583 195 Q 595 195 595 183 L 595 124 Q 595 112 607 112 L 640 112" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub" data-edge-to="s-key-terms" data-edge-key="3" data-composition-points="550,195;595,195;595,112;640,112" data-composition-crossover="halo" data-composition-independent="true" d="M 550 195 L 583 195 Q 595 195 595 183 L 595 124 Q 595 112 607 112 L 640 112" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 550 188 L 583 188 Q 595 188 595 176 L 595 124 Q 595 112 607 112 L 640 112" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="hub" data-edge-to="s-key-terms" data-edge-key="3" data-composition-points="550,188;595,188;595,112;640,112" data-composition-crossover="halo" data-composition-independent="true" d="M 550 188 L 583 188 Q 595 188 595 176 L 595 124 Q 595 112 607 112 L 640 112" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <g data-graph-role="automatic-crossover" style="--step:4">
-          <path data-graph-role="automatic-crossover-underlay" d="M 550 209 L 640 209" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
-          <path data-edge-from="hub" data-edge-to="s-interview-questions" data-edge-key="4" data-composition-points="550,209;640,209" data-composition-crossover="halo" data-composition-independent="true" d="M 550 209 L 640 209" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+          <path data-graph-role="automatic-crossover-underlay" d="M 550 202 L 640 202" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="hub" data-edge-to="s-interview-questions" data-edge-key="4" data-composition-points="550,202;640,202" data-composition-crossover="halo" data-composition-independent="true" d="M 550 202 L 640 202" class="a-default" data-animate="edge" style="--step:4" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:5">
+          <path data-graph-role="automatic-crossover-underlay" d="M 550 216 L 583 216 Q 595 216 595 228 L 595 280 Q 595 292 607 292 L 640 292" fill="none" stroke="#0f172a" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="hub" data-edge-to="s-references" data-edge-key="5" data-composition-points="550,216;595,216;595,292;640,292" data-composition-crossover="halo" data-composition-independent="true" d="M 550 216 L 583 216 Q 595 216 595 228 L 595 280 Q 595 292 607 292 L 640 292" class="a-default" data-animate="edge" style="--step:5" stroke-width="1.5" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
         </g>
         <!-- Components -->
-        <g id="node-hub" data-node-id="hub" data-node-label="MCP + WebMCP" data-node-kind="cloud" data-node-sublabel="5 sections" data-node-context="Architecture component" data-node-card="">
+        <g id="node-hub" data-node-id="hub" data-node-label="MCP + WebMCP" data-node-kind="cloud" data-node-sublabel="6 sections" data-node-context="Architecture component" data-node-card="">
           <rect x="340" y="170" width="210" height="64" rx="8" class="c-mask"/>
           <rect x="340" y="170" width="210" height="64" rx="8" class="c-cloud" data-animate="node" style="--step:0" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="352" y="197.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="192">MCP + WebMCP</text>
-          <text data-detail="context" x="352" y="214" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">5 sections</text>
+          <text data-detail="context" x="352" y="214" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">6 sections</text>
         </g>
-        <a href="/docs/mcp-basics" target="_top"><g id="node-s-mcp-basics" data-node-id="s-mcp-basics" data-node-label="MCP Basics" data-node-kind="frontend" data-node-sublabel="3 topics" data-node-context="Architecture component" data-node-card="">
+        <a href="/docs/mcp-basics" target="_top"><g id="node-s-mcp-basics" data-node-id="s-mcp-basics" data-node-label="MCP Basics" data-node-kind="frontend" data-node-sublabel="5 topics" data-node-context="Architecture component" data-node-card="">
           <rect x="40" y="80" width="210" height="64" rx="8" class="c-mask"/>
           <rect x="40" y="80" width="210" height="64" rx="8" class="c-frontend" data-animate="node" style="--step:1" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="52" y="107.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="192">MCP Basics</text>
-          <text data-detail="context" x="52" y="124" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">3 topics</text>
+          <text data-detail="context" x="52" y="124" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">5 topics</text>
         </g></a>
         <a href="/docs/webmcp" target="_top"><g id="node-s-webmcp" data-node-id="s-webmcp" data-node-label="WebMCP" data-node-kind="frontend" data-node-sublabel="4 topics" data-node-context="Architecture component" data-node-card="">
           <rect x="40" y="170" width="210" height="64" rx="8" class="c-mask"/>
@@ -102,6 +106,12 @@ svg [data-node-id] &gt; .c-mask { fill-opacity: 1; }
           <rect x="640" y="170" width="210" height="64" rx="8" class="c-backend" data-animate="node" style="--step:5" stroke-width="1.5"/>
           <text data-node-label="" data-detail-anchor="" x="652" y="197.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="192">Interview Questions</text>
           <text data-detail="context" x="652" y="214" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">2 topics</text>
+        </g></a>
+        <a href="/docs/references" target="_top"><g id="node-s-references" data-node-id="s-references" data-node-label="References" data-node-kind="backend" data-node-sublabel="1 topic" data-node-context="Architecture component" data-node-card="">
+          <rect x="640" y="260" width="210" height="64" rx="8" class="c-mask"/>
+          <rect x="640" y="260" width="210" height="64" rx="8" class="c-backend" data-animate="node" style="--step:6" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="652" y="287.5" class="t-primary" font-size="14" font-weight="600" text-anchor="start" data-card-width="192">References</text>
+          <text data-detail="context" x="652" y="304" class="t-muted" font-size="10.5" text-anchor="start" data-card-width="192">1 topic</text>
         </g></a>
         <!-- Connection labels -->
         <!-- Boundary labels (foreground masks keep routes out of titles) -->
