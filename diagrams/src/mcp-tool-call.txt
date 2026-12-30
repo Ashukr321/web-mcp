@@ -1,0 +1,13 @@
+title: One MCP tool call
+main: pick approve send run answer
+
+pick    start    Model picks a tool | after the user asks
+approve decision User approves?
+send    active   Client sends call | tools/call
+run     active   Server runs tool
+answer  success  Model answers
+stop    failure  Call cancelled
+
+approve -> send : yes
+approve -> stop : no
+run -> answer : result

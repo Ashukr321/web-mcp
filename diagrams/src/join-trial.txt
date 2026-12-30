@@ -1,0 +1,13 @@
+title: Turn on WebMCP
+main: site register copy add check
+
+site     decision Public site?
+register active   Register your site
+copy     active   Copy the token
+add      active   Add it to your pages
+check    success  Check it is on
+flag     active   Turn on Chrome flag
+
+site -> register : yes
+site -> flag : no
+flag -> check

@@ -1,0 +1,6 @@
+title: Agent loop
+note: until the task is done
+step: Read the context
+step: Pick a tool
+step: Run the tool
+step: Add the result

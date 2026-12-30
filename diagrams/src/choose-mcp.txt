@@ -1,0 +1,13 @@
+title: Choose MCP or WebMCP
+main: closed website both
+
+closed  decision Works with no page open?
+website decision Users act on your site?
+both    success  Use both
+webmcp  success  Use WebMCP
+mcp     success  Use MCP
+
+closed -> website : yes
+closed -> webmcp : no
+website -> both : yes
+website -> mcp : no

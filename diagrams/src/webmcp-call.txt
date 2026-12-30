@@ -1,0 +1,12 @@
+title: A WebMCP tool call in the browser
+main: register read approve run result
+
+register start    Page registers tools | when it opens
+read     active   Agent reads tools
+approve  decision User approves?
+run      active   Page runs the tool
+result   success  Page updates | returns result
+stop     failure  Call cancelled
+
+approve -> run : yes
+approve -> stop : no
